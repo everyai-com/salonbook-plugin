@@ -1,0 +1,32 @@
+{
+  "name": "salonbook",
+  "version": "1.0.0",
+  "description": "Plan salon visits: find slots, quote service, compare salons, build booking request, rebook schedule, appointment reminders.",
+  "author": {
+    "name": "Magicteams AI"
+  },
+  "homepage": "https://salon-book.magicteams.ai/",
+  "repository": "https://github.com/everyai-com/salonbook-plugin",
+  "license": "MIT",
+  "keywords": [
+    "appointment",
+    "booking",
+    "build",
+    "compare",
+    "find",
+    "quote",
+    "rebook",
+    "reminders",
+    "request",
+    "salons",
+    "schedule",
+    "service",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "displayName": "SalonBook",
+  "documentationUrl": "https://salon-book.magicteams.ai/",
+  "supportUrl": "https://salon-book.magicteams.ai/support",
+  "privacyPolicyUrl": "https://salon-book.magicteams.ai/privacy",
+  "termsOfServiceUrl": "https://salon-book.magicteams.ai/terms"
+}

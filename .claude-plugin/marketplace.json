@@ -1,0 +1,14 @@
+{
+  "name": "salonbook",
+  "description": "SalonBook: Plan salon visits.",
+  "owner": {
+    "name": "Magicteams AI"
+  },
+  "plugins": [
+    {
+      "name": "salonbook",
+      "source": "./",
+      "description": "Plan salon visits: find slots, quote service, compare salons, build booking request, rebook schedule, appointment reminders."
+    }
+  ]
+}
