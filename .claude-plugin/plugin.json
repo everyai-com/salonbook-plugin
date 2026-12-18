@@ -1,6 +1,6 @@
 {
   "name": "salonbook",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Plan salon visits: find slots, quote service, compare salons, build booking request, rebook schedule, appointment reminders.",
   "author": {
     "name": "Magicteams AI"
